@@ -1,4 +1,4 @@
-## Rekruteringsdagen.no
+## Rekrutteringsdagen.no
 Dokumentasjon for utviklingen av nettsiden til Rekrutteringsdagen.
 
 ### Under konstruksjon
